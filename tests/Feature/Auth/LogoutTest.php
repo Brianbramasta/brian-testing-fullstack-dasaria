@@ -38,7 +38,7 @@ class LogoutTest extends TestCase
             ->assertJson([
                 'meta' => [
                     'status' => 401,
-                    'message' => 'Unauthenticated. Token tidak valid atau tidak ditemukan.',
+                    'message' => 'Unauthenticated. Sesi tidak ditemukan.',
                 ],
                 'data' => null,
             ]);

@@ -50,7 +50,7 @@ class LoginTest extends TestCase
         $response->assertStatus(422)
             ->assertJsonStructure([
                 'meta' => ['status', 'message'],
-                'errors' => ['email', 'password'],
+                'data' => ['email', 'password'],
             ]);
     }
 
